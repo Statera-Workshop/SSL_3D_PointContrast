@@ -1,0 +1,17 @@
+{
+ "name": "pt4s_pointcontrast",
+ "group": "P4_SSL3D",
+ "stage": "S-train",
+ "verdict": "fail",
+ "reason": "not above the random-weight reference",
+ "metric": "linear probe point mIoU (background, vehicle, pedestrian, cyclist)",
+ "value": 0.244,
+ "chance": 0.2745,
+ "first10_loss": 1.1245,
+ "last10_loss": 0.33503,
+ "gpu_h": 0.728,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-26 10:31",
+ "notes": "PointContrast (Xie et al. 2020): PointInfoNCE (tau 0.07) over 1024 matched points of two views. Workshop: both views from one scan (rotation, scale, flip, independent point dropout); the paper uses two partial scans of an indoor scene; class IoU [0.957, 0.001, 0.016, 0.003]; 12000 steps, batch 8, 3000 scans; peak VRAM 6.4 GiB; seed 777"
+}
